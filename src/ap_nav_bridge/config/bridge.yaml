@@ -1,0 +1,28 @@
+cmd_vel_mavlink_bridge:
+  ros__parameters:
+    mavlink_url: "serial:/dev/ttyACM0:115200"
+    target_system: 1
+    target_component: 1
+    control_mode: "rc_override"
+
+    max_linear_speed: 0.5
+    max_angular_speed: 1.0
+    command_rate_hz: 20.0
+    cmd_timeout_sec: 0.5
+
+    steering_channel: 1
+    throttle_channel: 3
+    steering_pwm_center: 1500
+    throttle_pwm_center: 1500
+    steering_pwm_range: 400
+    throttle_pwm_range: 400
+
+    throttle_trim: 0
+    steering_trim: 0
+    reverse_throttle: false
+    reverse_steering: false
+    allow_negative_throttle: true
+
+    send_heartbeat: true
+    heartbeat_rate_hz: 1.0
+    require_armed: false

@@ -1,0 +1,19 @@
+robot:
+  ros__parameters:
+    base_frame: "base_link"
+    odom_frame: "odom"
+    map_frame: "map"
+    laser_frame: "laser"
+
+    wheel_separation: 0.42
+    wheel_radius: 0.085
+    base_length: 0.55
+    base_width: 0.42
+
+    laser_x: 0.18
+    laser_y: 0.0
+    laser_z: 0.18
+    laser_roll: 0.0
+    laser_pitch: 0.0
+    laser_yaw: 0.0
+
